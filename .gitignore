@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+.next/
+out/
+
+# Tauri
+apps/desktop/src-tauri/target/
+apps/desktop/src-tauri/gen/
+
+# Environment variables
+.env
+.env.local
+.env.staging
+.env.production
+
+# Turbo
+.turbo/
+
+# IDE
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Temp files
+.commitmsg
+
+# Tauri updater signing keys (秘密鍵は絶対にコミットしない)
+.tauri/updater.key
+
+# Supabase
+supabase/.temp/

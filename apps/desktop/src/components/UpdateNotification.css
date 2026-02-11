@@ -1,0 +1,103 @@
+.update-notification {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+  max-width: 420px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.update-notification--available {
+  background-color: #e8f5e9;
+  border: 1px solid #4caf50;
+  color: #1b5e20;
+}
+
+.update-notification--downloading {
+  background-color: #e3f2fd;
+  border: 1px solid #2196f3;
+  color: #0d47a1;
+}
+
+.update-notification--installing {
+  background-color: #fff3e0;
+  border: 1px solid #ff9800;
+  color: #e65100;
+}
+
+.update-notification--error {
+  background-color: #fce4ec;
+  border: 1px solid #f44336;
+  color: #b71c1c;
+}
+
+.update-notification__icon {
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.update-notification__text {
+  flex: 1;
+  line-height: 1.4;
+}
+
+.update-notification__button {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  background-color: #4caf50;
+  color: #fff;
+  transition: background-color 0.2s;
+}
+
+.update-notification__button:hover {
+  background-color: #388e3c;
+}
+
+.update-notification__button--secondary {
+  background-color: transparent;
+  color: #666;
+  border: 1px solid #ccc;
+}
+
+.update-notification__button--secondary:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.update-notification__progress-bar {
+  width: 120px;
+  height: 6px;
+  background-color: rgba(0, 0, 0, 0.1);
+  border-radius: 3px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.update-notification__progress-fill {
+  height: 100%;
+  background-color: #2196f3;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}

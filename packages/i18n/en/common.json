@@ -1,0 +1,57 @@
+{
+  "app": {
+    "name": "My App",
+    "stagingBadge": "STAGING"
+  },
+  "nav": {
+    "home": "Home",
+    "settings": "Settings",
+    "about": "About"
+  },
+  "action": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "retry": "Retry",
+    "back": "Back"
+  },
+  "status": {
+    "loading": "Loading...",
+    "saving": "Saving...",
+    "error": "An error occurred",
+    "success": "Completed"
+  },
+  "language": {
+    "label": "Language",
+    "ja": "日本語",
+    "en": "English"
+  },
+  "web": {
+    "brand": {
+      "description": "Your application description",
+      "feature1": "Feature 1",
+      "feature2": "Feature 2",
+      "feature3": "Feature 3",
+      "feature4": "Feature 4"
+    },
+    "home": {
+      "title": "Welcome to My App",
+      "description": "Sign in to your account to get started.",
+      "login": "Sign In",
+      "register": "Sign Up",
+      "download": "Download Desktop App"
+    }
+  },
+  "updater": {
+    "available": "New version v{{version}} is available",
+    "installButton": "Update",
+    "later": "Later",
+    "downloading": "Downloading... ({{progress}}%)",
+    "installing": "Installing... The app will restart",
+    "error": "Update check failed",
+    "upToDate": "You're up to date"
+  },
+  "performance": {
+    "slowStorageWarning": "This file is on a slow storage device. Copy it to an SSD for faster performance."
+  }
+}

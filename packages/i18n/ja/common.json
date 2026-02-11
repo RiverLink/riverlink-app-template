@@ -1,0 +1,57 @@
+{
+  "app": {
+    "name": "My App",
+    "stagingBadge": "STAGING"
+  },
+  "nav": {
+    "home": "ホーム",
+    "settings": "設定",
+    "about": "このアプリについて"
+  },
+  "action": {
+    "save": "保存",
+    "cancel": "キャンセル",
+    "close": "閉じる",
+    "retry": "再試行",
+    "back": "戻る"
+  },
+  "status": {
+    "loading": "読み込み中...",
+    "saving": "保存中...",
+    "error": "エラーが発生しました",
+    "success": "完了しました"
+  },
+  "language": {
+    "label": "言語",
+    "ja": "日本語",
+    "en": "English"
+  },
+  "web": {
+    "brand": {
+      "description": "あなたのアプリケーションの説明",
+      "feature1": "機能1",
+      "feature2": "機能2",
+      "feature3": "機能3",
+      "feature4": "機能4"
+    },
+    "home": {
+      "title": "My Appへようこそ",
+      "description": "アカウントにログインしてご利用ください。",
+      "login": "ログイン",
+      "register": "新規登録",
+      "download": "デスクトップアプリをダウンロード"
+    }
+  },
+  "updater": {
+    "available": "新しいバージョン v{{version}} が利用可能です",
+    "installButton": "更新する",
+    "later": "後で",
+    "downloading": "ダウンロード中... ({{progress}}%)",
+    "installing": "インストール中... アプリが再起動します",
+    "error": "更新チェックに失敗しました",
+    "upToDate": "最新バージョンです"
+  },
+  "performance": {
+    "slowStorageWarning": "このファイルは低速ストレージ上にあります。SSDにコピーすると高速になります。"
+  }
+}
